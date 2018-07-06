@@ -7,15 +7,7 @@ jsoup-1.11.2.jar
 複製該檔案，貼至src
 對該檔案按右鍵/build path/add build path
 
-# jQuery
-選
-擇器
 
-http://api.jquery.com/category/selectors/
-
-http://www.runoob.com/jquery/jquery-ref-traversing.html
-
-https://ithelp.ithome.com.tw/articles/10095237
 
 datatable 中文化
 
