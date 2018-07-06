@@ -1,6 +1,2 @@
 # set & if
-`<c:set var="salary" scope="session" value="${2000*2}"/>`
-`<c:if test="${salary > 2000}">`
-   `<p>我的工资为: <c:out value="${salary}"/><p>`
-`</c:if>`
 (http://www.runoob.com/jsp/jstl-core-if-tag.html)
