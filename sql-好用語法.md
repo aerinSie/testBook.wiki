@@ -12,3 +12,4 @@ https://www.1keydata.com/tw/sql/sql-alter-table.html
 
 Pivot
 https://www.codeproject.com/Articles/232181/SQL-Pivot-with-Grand-Total-Column-and-Row
+http://myericho.blogspot.com/2014/07/sql-server-pivot.html
